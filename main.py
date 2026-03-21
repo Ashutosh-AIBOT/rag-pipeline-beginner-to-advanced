@@ -6,6 +6,8 @@ from pydantic import BaseModel
 from typing import List
 from config import API_KEY
 from papers import (search_arxiv, search_semantic,
+import utils.transport
+import utils.session
                     summarize_paper, compare_papers)
 
 app = FastAPI(title="Research App",
